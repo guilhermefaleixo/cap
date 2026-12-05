@@ -132,6 +132,9 @@ func (t IDToken) verifyHashClaim(claimName string, token string) (bool, error) {
 	case RS512, ES512, PS512:
 		h = sha512.New()
 	case MLDSA44, MLDSA65, MLDSA87:
+		// OpenID Connect Token Hash Algorithm Implementer's Guide 1.0, draft 00,
+		// section 2 specifies SHAKE256 with 64 output bytes, then the left half.
+		// https://openid.net/specs/openid-connect-token-hash-algorithms-1_0-00.html#section-2
 		digest = sha3.SumSHAKE256([]byte(token), 64)
 	case EdDSA:
 		return false, nil

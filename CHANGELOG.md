@@ -5,6 +5,7 @@ Canonical reference for changes, improvements, and bugfixes for cap.
 ## Next
 
 * saml: fix InResponseTo request-correlation bypass ([PR #192](https://github.com/hashicorp/cap/pull/192))
+* update jose-jwt: updating to 4.1.9 that supports pqc algorithms
 
 ## 0.13.0
 
