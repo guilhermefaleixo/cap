@@ -5,7 +5,7 @@ Canonical reference for changes, improvements, and bugfixes for cap.
 ## Next
 
 * saml: fix InResponseTo request-correlation bypass ([PR #192](https://github.com/hashicorp/cap/pull/192))
-* update jose-jwt: updating to 4.1.9 that supports pqc algorithms
+* jwt, oidc: support ML-DSA-44/65/87 verification, PEM public keys, OIDC hash claims, and client assertions; require Go 1.27+ ([PR #213](https://github.com/hashicorp/cap/pull/213))
 
 ## 0.13.0
 
